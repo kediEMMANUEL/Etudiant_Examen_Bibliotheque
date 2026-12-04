@@ -1,0 +1,8 @@
+Dossier réservé à la partie B (Data First).
+
+1. Exécutez Scripts/BibliothequeEmprunts.sql pour créer la base BibliothequeEmprunts.
+2. Générez ici, par rétro-ingénierie (dotnet ef dbcontext scaffold), le contexte EmpruntsContext
+   (dans DataFirst/) et les entités (dans DataFirst/Models/).
+3. Ajoutez ensuite : Models/Emprunt.Partial.cs, Repositories/IMembreRepository.cs, Repositories/IEmpruntRepository.cs,
+   Repositories/MembreRepository.cs et Repositories/EmpruntRepository.cs (voir énoncé, parties B2 à B4 et annexe B).
+4. Supprimez ce fichier une fois le travail terminé (facultatif).
